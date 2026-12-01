@@ -113,7 +113,7 @@
 
     "@pitolabs/agent-docs": ["@pitolabs/agent-docs@0.1.4", "", { "dependencies": { "@libsql/client": "0.18.0", "aws4fetch": "1.0.20", "zod": "4.6.7" }, "peerDependencies": { "@mastra/core": ">=1.79.0" }, "optionalPeers": ["@mastra/core"] }, "sha512-ox5NQuA//EKIr/CQf42ygas8yXNWp5yKfSBMk94lmMpggwy0sHXr/hClUrStWvGy/Ds7aJmpHZzEoqfY45PXWA=="],
 
-    "@posthog/core": ["@posthog/core@1.69.4", "", { "dependencies": { "@posthog/types": "^1.428.0" } }, "sha512-WxsB74lUt/JMK1fi6pPmVwvs/SWTI7jZiaMD0sc2f8b89okEiGgxQ1eVPGl4g7ntB0/UZc+XKnu7nIqCx/zraA=="],
+    "@posthog/core": ["@posthog/core@1.69.5", "", { "dependencies": { "@posthog/types": "^1.428.0" } }, "sha512-bV8agwwX5aoN79BHqnDIvSWv94au032zINL+iVpCUS3YxlIPPY2RQhuUxtHyrGXNRMVyZDO7YtkLFC0JKEYr4w=="],
 
     "@posthog/types": ["@posthog/types@1.428.0", "", {}, "sha512-L/sVni5NqCy1bgXvHPQo5bQiTRY5OHMxKU2m4dN8GyrjoHn1+c/zpQXauS7kBhVjVgr4F6kHfBTx3WKSnQnfrQ=="],
 
