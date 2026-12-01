@@ -8,6 +8,10 @@
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-a78bfa"></a>
 </p>
 
+> [!WARNING]
+> **Archived (2026-12).** agent-notes is no longer maintained and the npm package is deprecated. We moved our agents'
+> knowledge bases to [Mastra Knowledge](https://mastra.ai/docs). The code stays here under the MIT license.
+
 # 👋 Welcome to agent-notes
 
 Give your AI agent **a folder of Markdown notes as its knowledge base** — an Obsidian vault, or one folder of it. The
