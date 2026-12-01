@@ -3,7 +3,7 @@
 # (EMBEDDINGS_*, OPENROUTER_API_KEY, AGENT_NOTES_TOKEN); without EMBEDDINGS_PROVIDER, search is by words.
 #   docker build -t agent-notes .
 #   docker run -v ~/notes:/notes -v agent-notes-data:/data -p 8070:8070 -e AGENT_NOTES_TOKEN=... agent-notes
-FROM node:24-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530 AS build
+FROM node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f AS build
 WORKDIR /app
 RUN npm install -g --no-audit --no-fund bun@1.4.4
 COPY package.json bun.lock tsconfig.json tsconfig.build.json ./
@@ -13,7 +13,7 @@ RUN bun run build \
     && rm -rf node_modules \
     && bun install --frozen-lockfile --production --ignore-scripts
 
-FROM node:24-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530
+FROM node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
 ENV NODE_ENV=production
 WORKDIR /app
 COPY --from=build /app/package.json ./
